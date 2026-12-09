@@ -4,7 +4,7 @@
 #       已排除头条/飞书/番茄/穿山甲等其它字节产品
 # 来源：blackmatrix7/ios_rule_script ByteDance(370+ 域名) 按关键词过滤 + DouYin 子表 + 上游多表并集
 # 校验：AliDNS DoH (223.5.5.5) 抽查可解析
-# 重建：2026-11-21 by Hermes（原 bluee1111/egern-douyin 因账号封禁丢失，此为新账号重建版）
+# 重建：2026-11-21 by Hermes（原 deli99886-glitch/egern-douyin 因账号封禁丢失，此为新账号重建版）
 DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,amemv.net
